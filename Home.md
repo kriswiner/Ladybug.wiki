@@ -16,7 +16,7 @@ If at this point you are still having trouble loading a new sketch there are thr
 
 First, unplug the Ladybug or Butterfly, close all serial monitors, quit the Arduino IDE, restart the Arduino IDE and reconnect the Ladybug or Butterfly. This is sometimes necessary if the serial port is disconnected, multiple unsuccessful flash attempts are made or the computer gets confused in some manner.
 
-Second, press and hold the boot button (BTN, right most button) while pressing and releasing the RST button. Release the boot button. This puts the device into boot loader mode, which should not be required for the Arduino IDE, but is sometimes useful if your compuer gets confused about open COM ports, etc.
+Second, press and hold the boot button (BTN, right most button) while pressing and releasing the RST button. Release the boot button. This puts the device into boot loader mode, which should not be required for the Arduino IDE, but is sometimes useful if your computer gets confused about open COM ports, etc.
 
 Lastly, if none of these methods work, with the Ladybug or Butterfly in boot loader mode, run [Zadig](http://zadig.akeo.ie/) (for Windows machines), choose list all devices in options, select STM32 boot loader, and press the big button that says "Reinstall WCID Driver". This is sometimes necessary if Windows associates the wrong driver for your Ladybug or Butterfly device.
 
