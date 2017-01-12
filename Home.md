@@ -6,7 +6,7 @@ When you first get your Ladybug, Butterfly, or Dragonfly it will have been progr
 
 In order to set up the Arduino IDE to program Ladybug or Butterfly yourself, first make sure you are using the latest Arduino IDE version 1.6.13 or later. You can download the latest version [here](https://www.arduino.cc/en/Main/Software). In the boards manager, make sure you have uninstalled any previous version of the STM32L4 core and make sure you have installed the latest SAMD boards. The latter provide the compiler for STM32L4 sketches. 
 
-Download the latest STM32L4 core from [here](https://www.arduino.cc/en/Main/Software) and copy into a directory on your computer wherever you keep your Arduino sketches as ../Arduino/hardware/grumpyoldpizza/STM32L4.
+Download the latest STM32L4 core from [here](https://github.com/GrumpyOldPizza/arduino-STM32L4) and copy into a directory on your computer wherever you keep your Arduino sketches as ../Arduino/hardware/grumpyoldpizza/STM32L4.
 
 Close the Arduino IDE and restart it. You should now see in the board selector STM32L4 boards for Ladybug, Butterfly, etc. Choose the appropriate board in the board selector, choose a sketch, plug in your device. If a COM port has been assigned by your computer (this happens automatically on Windows 10) make sure you have selected this port before you attempt to compile and load the program.
 
