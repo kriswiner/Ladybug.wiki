@@ -4,3 +4,6 @@ The Arduino IDE is still under development. Most of the familiar peripherals wor
 
 ![LadybugandButterfly](https://cloud.githubusercontent.com/assets/6698410/22093646/523ba2e8-ddbc-11e6-94b6-e88590fd84aa.jpg)
 
+If you are having trouble, have questions, or comments please e-mail me at tleracorp@gmail.com
+
+(C) Tlera Corp 2017
