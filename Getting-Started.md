@@ -14,6 +14,6 @@ First, unplug the Ladybug or Butterfly, close all serial monitors, quit the Ardu
 
 Second, press and hold the boot button (BTN, right most button) while pressing and releasing the RST button. Release the boot button. This puts the device into boot loader mode, which should not be required for the Arduino IDE, but is sometimes useful if your computer gets confused about open COM ports, etc.
 
-Lastly, if none of these methods work, with the Ladybug or Butterfly in boot loader mode, run [Zadig](http://zadig.akeo.ie/) (for Windows machines), choose list all devices in options, select STM32 boot loader, and press the big button that says "Reinstall WCID Driver". This is sometimes necessary if Windows associates the wrong driver for your Ladybug or Butterfly device.
+Lastly, if none of these methods work, with the Ladybug or Butterfly in boot loader mode, run [Zadig](http://zadig.akeo.ie/) (for Windows machines), choose list all devices in options, select STM32 boot loader, and press the big button that says "Reinstall WCID Driver". Or with the Ladybug on normal mode click “Replace Driver” (drop down in the big button) with the box above it saying “WinUSB(v6.1.7600.26385)”. This is sometimes necessary if Windows associates the wrong driver (like the Teeniduino driver) for your Ladybug or Butterfly device.
 
 If none of these steps results in a working, flashable Ladybug or Butterfly please e-mail me at tleracorp@gmail.com and I will help you figure out what the heck is going wrong.
