@@ -6,4 +6,4 @@ The Arduino IDE is still under development. Most of the familiar peripherals wor
 
 If you are having trouble, have questions, or comments please e-mail me at tleracorp@gmail.com
 
-(C) Tlera Corp 2017
+(c) Tlera Corp 2017
