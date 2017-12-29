@@ -31,6 +31,6 @@ This ensures that unless the MCU has been notified that an interrupt has been re
 **Stop mode**
 The STM32.stop(); call at the end of the loop simply puts the STM32L4 into one of the low power states that maintains system RAM; i.e., preserves the state of the system. This means that when the STM32L4 is woken on the next interrupt, it can carry on as though it never went to "sleep". The power savings in this mode can be substantial if the sensors are managed properly. The MCU itself uses less than 2 uA in stop mode. So the longer the system can stay in this mode the lower will be the average power used.
 
-This is just an outline of what can be done to achieve low average power usage and the details will depend on what mix of sensors and peripherals you choose in your application. Here is a more or less complete example of one such device with some details of power savings achieved. You should be able to recognize the strategies mentioned above in the accompanying sketch.
+This is just an outline of what can be done to achieve low average power usage and the details will depend on what mix of sensors and peripherals you choose in your application. [Here](https://github.com/kriswiner/Ladybug/tree/master/BME280_VEML6040) is a more or less complete example of one such device with some details of power savings achieved. You should be able to recognize the strategies mentioned above in the accompanying sketch.
 
 As always, if you have questions about achieving low power using the STM32L4, ask at tleracorp@gmail.com.
