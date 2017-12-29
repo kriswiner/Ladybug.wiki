@@ -1,7 +1,7 @@
 The STM32L432KC MCU at the heart of the Ladybug is specifically designed for low-power operation. Low-power operation can be achieved by making use of three basic ingredients: CPU clock speed, use of stop mode, and use of interrupts. Let's take a look at all three.
 
 **Clock Speed**
-The MCU includes the ability to run at various CPU speeds from 1 MHz to 80 MHz. The power expended will be roughly proportional to the CPU speed. So if it costs 5 mA to blink and led once a second at 80 MHz, it will cost 500 uA to do the same task at 4 MHz. The clock speed is set in the Tools pull down menu of the Arduino IDE during sketch flashing and is fixed for that particular programming event. In the forthcoming Arduino core release, the CPU speed will be dynamically selectable in the Arduino program so this aspect of power management will become much more flexible. 
+The MCU includes the ability to run at various CPU speeds from 1 MHz to 80 MHz. The power expended will be roughly proportional to the CPU speed. So if it costs 5 mA to blink an led once a second at 80 MHz, it will cost 500 uA to do the same task at 4 MHz. The clock speed is set in the Tools pull down menu of the Arduino IDE during sketch flashing and is fixed for that particular programming event. In the forthcoming Arduino core release, the CPU speed will be dynamically selectable in the Arduino program so this aspect of power management will become much more flexible. 
 
 ![clockspeed](https://user-images.githubusercontent.com/6698410/34447815-55d1db08-ec9c-11e7-9815-b299830e5bcd.jpg)
 
